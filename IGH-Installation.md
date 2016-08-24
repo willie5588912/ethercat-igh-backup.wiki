@@ -59,12 +59,3 @@ Now check:
 sudo /etc/init.d/ethercat start 
 ```
 You should see something like: **Starting EtherCAT master 1.5.2  done**.
-
-
-The following only needs to be done when you want to use the branch own-usage.
-Clone header files and libraries:
-```
-sudo cp /opt/etherlab/include/* /usr/local/include/
-sudo cp /opt/etherlab/lib/lib* /usr/local/lib/
-sudo ldconfig
-```
