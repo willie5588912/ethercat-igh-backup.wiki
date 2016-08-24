@@ -8,7 +8,7 @@ hg clone http://hg.code.sf.net/p/etherlabmaster/code ethercat-igh
 cd ethercat-igh/
 hg update stable-1.5
 ```
-In case the mercurial link fails, I have a backup:
+In case the mercurial link fails, use this backup:
 ```
 git clone https://github.com/willie5588912/ethercat-igh-backup.git ethercat-igh
 cd ethercat-igh/
